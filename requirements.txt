@@ -1,2 +1,1 @@
-python-telegram-bot==21.5b0
-
+git+https://github.com/python-telegram-bot/python-telegram-bot.git
